@@ -40,19 +40,19 @@ Diseño y desarrollo de una página web para un estudiante de Arquitectura de la
 
 [Ver sitio web](https://lovable.dev/preview/k9IpH0xxZuWQpib7v67g5CEeCYQWKoRL) · [Presentación y código](Proyectos/Pagina-Web/README.md)
 
-### 4. Sistema de Gestión de Biblioteca
-**Año:** 2025 · **Materia:** Programación I · **Tecnología principal:** Python
-
-Sistema desarrollado en Python para administrar un catálogo de libros y gestionar usuarios, préstamos, devoluciones y disponibilidad de ejemplares.
-
-[Presentación](Proyectos/Biblioteca/README.md) · [Código fuente](https://github.com/iaragodoy16/proyectoBiblioteca)
-
-### 5. Actividades de Redes – Cisco Packet Tracer
+### 4. Actividades de Redes – Cisco Packet Tracer
 **Año:** 2026 · **Herramienta principal:** Cisco Packet Tracer
 
 Prácticas de configuración de redes que incluyen VLANs, conexiones entre routers, rutas estáticas y topologías Ethernet.
 
 [Ver actividades de Redes](Proyectos/Redes-Cisco/README.md)
+
+### 5. Sistema de Gestión de Biblioteca
+**Año:** 2025 · **Materia:** Programación I · **Tecnología principal:** Python
+
+Sistema desarrollado en Python para administrar un catálogo de libros y gestionar usuarios, préstamos, devoluciones y disponibilidad de ejemplares.
+
+[Presentación](Proyectos/Biblioteca/README.md) · [Código fuente](https://github.com/iaragodoy16/proyectoBiblioteca)
 
 ---
 
