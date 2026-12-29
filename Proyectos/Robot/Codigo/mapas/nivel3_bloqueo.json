@@ -1,0 +1,10 @@
+{
+  "nombre": "Mapa 3 - Fracaso de la estrategia",
+  "descripcion": "Existe un camino al destino, pero una estrategia que solo mira la distancia puede quedar encerrada.",
+  "grilla": [[0,0,0,1,2,0,0],[0,0,0,1,1,0,0],[0,0,0,1,1,1,0],[0,0,0,1,0,0,0],[0,0,2,0,0,0,0],[0,0,1,0,1,0,0],[1,0,0,0,0,1,0]],
+  "inicio": [0,0],
+  "destino": [6,6],
+  "tamano_celda_metros": 0.5,
+  "orientacion_inicial": "ESTE",
+  "maximo_pasos": 50
+}
