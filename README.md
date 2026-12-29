@@ -24,28 +24,29 @@ A lo largo de mi formación trabajé con diferentes lenguajes, tecnologías y he
 
 Diseño e implementación de una base de datos relacional para gestionar y dar seguimiento a procesos logísticos de distribución de medicamentos, desde los pedidos y el picking hasta las entregas y la trazabilidad de los lotes.
 
-[Ver presentación del proyecto](Proyectos/Andreani/README.md) · [Ver repositorio con el código](https://github.com/iaragodoy16/Andreani-SQL)
+[Presentación](Proyectos/Andreani/README.md) · [Código fuente](https://github.com/iaragodoy16/Andreani-SQL)
 
 ### 2. Planificador de rutas para robot Unitree G1
 **Año:** 2026 · **Materia:** Programación III · **Tecnología principal:** Python · **Algoritmo:** GREEDY
 
 Implementación de un planificador de rutas sobre una grilla que utiliza distancia Manhattan para seleccionar movimientos y traduce la ruta calculada en instrucciones para el simulador Unitree G1. Incluye pruebas con tres escenarios que muestran una solución directa, una ruta no óptima y un caso de bloqueo.
 
-[Ver presentación del proyecto](Proyectos/Robot/README.md)
+[Presentación y código](Proyectos/Robot/README.md)
 
 ### 3. Sitio web para estudiante de Arquitectura
 **Año:** 2026 · **Cliente / destinatario:** Estudiante de Arquitectura de la Universidad de Buenos Aires (UBA) · **Herramienta:** Lovable
 
 Diseño y desarrollo de una página web para un estudiante de Arquitectura de la UBA. El sitio está pensado para organizar y presentar sus trabajos académicos y proyectos realizados durante su formación.
 
-[Ver sitio web](https://lovable.dev/preview/k9IpH0xxZuWQpib7v67g5CEeCYQWKoRL) · [Ver presentación del proyecto](Proyectos/Pagina-Web/README.md)
+[Ver sitio web](https://lovable.dev/preview/k9IpH0xxZuWQpib7v67g5CEeCYQWKoRL) · [Presentación y código](Proyectos/Pagina-Web/README.md)
 
 ### 4. Sistema de Gestión de Biblioteca
 **Año:** 2025 · **Materia:** Programación I · **Tecnología principal:** Python
 
 Sistema desarrollado en Python para administrar un catálogo de libros y gestionar usuarios, préstamos, devoluciones y disponibilidad de ejemplares.
 
-[Ver presentación del proyecto](Proyectos/Biblioteca/README.md) · [Ver repositorio con el código](https://github.com/iaragodoy16/proyectoBiblioteca)
+[Presentación](Proyectos/Biblioteca/README.md) · [Código fuente](https://github.com/iaragodoy16/proyectoBiblioteca)
+
 ---
 
 Este portfolio refleja mi proceso de aprendizaje y mi interés por seguir desarrollando habilidades en el ámbito de los sistemas de información.
