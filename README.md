@@ -22,7 +22,7 @@ A lo largo de mi formación trabajé con diferentes lenguajes, tecnologías y he
 ### 1. Sitio web para estudiante de Arquitectura
 **Año:** 2026 · **Cliente / destinatario:** Estudiante de Arquitectura de la Universidad de Buenos Aires (UBA) · **Herramienta:** Lovable
 
-Diseño y desarrollo de una página web realizada por mí para un estudiante de Arquitectura de la UBA. El sitio está pensado para organizar y presentar sus trabajos académicos y proyectos realizados durante su formación.
+Diseño y desarrollo de una página web para un estudiante de Arquitectura de la UBA. El sitio está pensado para organizar y presentar sus trabajos académicos y proyectos realizados durante su formación.
 
 [Ver sitio web](https://lovable.dev/preview/k9IpH0xxZuWQpib7v67g5CEeCYQWKoRL) · [Ver presentación del proyecto](Proyectos/Pagina-Web/README.md)
 
