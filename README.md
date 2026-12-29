@@ -47,6 +47,13 @@ Sistema desarrollado en Python para administrar un catálogo de libros y gestion
 
 [Presentación](Proyectos/Biblioteca/README.md) · [Código fuente](https://github.com/iaragodoy16/proyectoBiblioteca)
 
+### 5. Actividades de Redes – Cisco Packet Tracer
+**Año:** 2026 · **Herramienta principal:** Cisco Packet Tracer
+
+Prácticas de configuración de redes que incluyen VLANs, conexiones entre routers, rutas estáticas y topologías Ethernet.
+
+[Ver actividades de Redes](Proyectos/Redes-Cisco/README.md)
+
 ---
 
 Este portfolio refleja mi proceso de aprendizaje y mi interés por seguir desarrollando habilidades en el ámbito de los sistemas de información.
