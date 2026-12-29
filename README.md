@@ -6,31 +6,7 @@ Cada proyecto representa una experiencia de aprendizaje y una oportunidad para t
 
 ## Proyectos
 
-### 1. Sistema de Gestión de Biblioteca
-**Año:** 2025  
-**Materia / contexto:** Proyecto académico grupal – Grupo 10  
-**Tecnología principal:** Python
-
-[Ver repositorio del proyecto](https://github.com/iaragodoy16/proyectoBiblioteca)
-
-Sistema de gestión de biblioteca desarrollado en Python para administrar un catálogo de libros y el circuito de préstamos y devoluciones. Incluye funcionalidades diferenciadas para usuarios y administradores, con persistencia de información mediante archivos CSV y JSON.
-
-**Funcionalidades principales**
-- Registro, inicio de sesión y recuperación de contraseña.
-- Consulta y búsqueda de libros por título y género.
-- Gestión de préstamos, devoluciones y disponibilidad de ejemplares.
-- Seguimiento de fechas de vencimiento y préstamos atrasados.
-- Restricciones de préstamo para usuarios con devoluciones pendientes.
-- Administración del catálogo: alta, modificación y eliminación de libros.
-- Reportes de préstamos activos y usuarios con préstamos vencidos.
-- Validación de entradas, manejo de errores y paginación de resultados.
-
-**Conocimientos aplicados**
-Python, programación estructurada, funciones, listas, diccionarios, matrices, validaciones, manejo de excepciones, lectura y escritura de archivos, CSV y JSON.
-
----
-
-### 2. Sistema de Gestión y Trazabilidad Logística – Andreani
+### 1. Sistema de Gestión y Trazabilidad Logística – Andreani
 **Año:** 2026  
 **Materia / contexto:** Proyecto académico grupal – Ingeniería de Datos, UADE  
 **Tecnología principal:** Microsoft SQL Server / T-SQL
@@ -59,6 +35,32 @@ Diseño e implementación de una base de datos relacional para representar proce
 
 **Conocimientos aplicados**
 SQL Server, T-SQL, modelado de bases de datos, normalización, integridad referencial, consultas SQL, JOIN, funciones, vistas, procedimientos almacenados, triggers, transacciones y análisis de indicadores.
+
+---
+
+---
+
+### 2. Sistema de Gestión de Biblioteca
+**Año:** 2025  
+**Materia / contexto:** Proyecto académico grupal – Grupo 10  
+**Tecnología principal:** Python
+
+[Ver repositorio del proyecto](https://github.com/iaragodoy16/proyectoBiblioteca)
+
+Sistema de gestión de biblioteca desarrollado en Python para administrar un catálogo de libros y el circuito de préstamos y devoluciones. Incluye funcionalidades diferenciadas para usuarios y administradores, con persistencia de información mediante archivos CSV y JSON.
+
+**Funcionalidades principales**
+- Registro, inicio de sesión y recuperación de contraseña.
+- Consulta y búsqueda de libros por título y género.
+- Gestión de préstamos, devoluciones y disponibilidad de ejemplares.
+- Seguimiento de fechas de vencimiento y préstamos atrasados.
+- Restricciones de préstamo para usuarios con devoluciones pendientes.
+- Administración del catálogo: alta, modificación y eliminación de libros.
+- Reportes de préstamos activos y usuarios con préstamos vencidos.
+- Validación de entradas, manejo de errores y paginación de resultados.
+
+**Conocimientos aplicados**
+Python, programación estructurada, funciones, listas, diccionarios, matrices, validaciones, manejo de excepciones, lectura y escritura de archivos, CSV y JSON.
 
 ---
 
