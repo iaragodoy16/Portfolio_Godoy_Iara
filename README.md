@@ -19,14 +19,13 @@ A lo largo de mi formación trabajé con diferentes lenguajes, tecnologías y he
 
 ## Mis proyectos
 
-### 1. Página web del portfolio
-**Tecnología:** Lovable · (código fuente pendiente de incorporar)
+### 1. Portfolio de estudiante de Arquitectura
+**Año:** 2026 · **Institución:** Universidad de Buenos Aires (UBA) · **Herramienta:** Lovable
 
-Página web personal del portfolio, desarrollada en Lovable. En esta sección se incorporará el código fuente y los recursos del sitio.
+Página web que reúne y presenta trabajos académicos realizados por un estudiante de Arquitectura de la UBA. El portfolio organiza los proyectos y trabajos desarrollados durante su formación.
 
-[Ver carpeta del proyecto](Proyectos/Pagina-Web/README.md)
+[Ver presentación del proyecto](Proyectos/Pagina-Web/README.md)
 
-### 2. Sistema de Gestión y Trazabilidad Logística – Andreani
 ### 2. Sistema de Gestión y Trazabilidad Logística – Andreani
 **Año:** 2026 · **Materia:** Ingeniería de Datos · **Tecnología principal:** SQL Server / T-SQL
 
