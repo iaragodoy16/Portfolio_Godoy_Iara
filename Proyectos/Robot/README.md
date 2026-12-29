@@ -20,9 +20,19 @@ La solución contempla la validación de celdas transitables, obstáculos, zonas
 
 Los escenarios muestran que GREEDY es simple y rápido, pero no garantiza encontrar la ruta óptima ni una solución cuando existe un camino alternativo, porque no retrocede sobre decisiones anteriores.
 
-## Archivos del proyecto
+## Código fuente visible en GitHub
 
-- [Descargar código completo del proyecto (ZIP)](Planificador_Rutas_Unitree_G1.zip)
+Los archivos principales del algoritmo ahora se pueden abrir y leer directamente en GitHub, sin descargar el ZIP:
+
+- [Ver código fuente y mapas](Codigo/README.md)
+- [Algoritmo GREEDY en Python](Codigo/planificador_greedy.py)
+- [Módulo de recorrido y validación](Codigo/recorrido.py)
+- [Adaptador del robot](Codigo/robot.py)
+- [Mapas de prueba](Codigo/mapas/)
+
+## Descargas complementarias
+
+- [Descargar paquete completo con el entorno de simulación y recursos 3D (ZIP)](Planificador_Rutas_Unitree_G1.zip)
 - [Consultar informe del proyecto (PDF)](Informe_Planificador_Rutas_Unitree_G1.pdf)
 
 ## Tecnologías y conocimientos aplicados
