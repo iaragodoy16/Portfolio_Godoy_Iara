@@ -3,7 +3,7 @@
 **Año:** 2026  
 **Destinatario:** Estudiante de Arquitectura de la Universidad de Buenos Aires (UBA)  
 **Herramienta de desarrollo:** Lovable  
-**Tecnologías del proyecto:** React, TypeScript, Vite y Tailwind CSS
+**Tecnologías:** React, TypeScript, Vite y Tailwind CSS
 
 ## Descripción
 
@@ -11,19 +11,19 @@ Diseño y desarrollo de una página web para un estudiante de Arquitectura de la
 
 ## Sitio web
 
-[Ver página de vista previa en Lovable](https://lovable.dev/preview/k9IpH0xxZuWQpib7v67g5CEeCYQWKoRL)
+[Ver página de vista previa](https://lovable.dev/preview/k9IpH0xxZuWQpib7v67g5CEeCYQWKoRL)
 
-## Código fuente
+## Código fuente y estructura
 
-El código fuente del proyecto ya está incorporado en esta carpeta. Incluye los componentes de React, las rutas, los estilos, la configuración de Vite y las dependencias necesarias para el desarrollo.
+El proyecto está desarrollado con React y TypeScript, y utiliza Vite como herramienta de desarrollo y compilación. La interfaz se organiza en componentes reutilizables, rutas y hojas de estilo, lo que facilita el mantenimiento y la ampliación del sitio.
 
-- `src/components/Book.tsx`: componente principal del libro interactivo.
-- `src/lib/projects.ts`: contenido y organización de los proyectos y sus láminas.
-- `src/assets/`: referencias de los recursos gráficos utilizados.
-- `package.json`: dependencias y comandos del proyecto.
+Entre sus principales archivos y módulos se encuentran:
 
-## Imágenes y recursos gráficos
+- `src/components/Book.tsx`: implementa el libro digital interactivo que permite recorrer y visualizar los trabajos.
+- `src/lib/projects.ts`: organiza la información de los proyectos y el contenido que se presenta en cada sección del libro.
+- `src/routes/`: contiene la estructura de navegación y las páginas de la aplicación.
+- `src/styles.css`: reúne los estilos generales de la interfaz.
+- `src/assets/`: contiene las referencias a los recursos gráficos utilizados en la presentación de los trabajos.
+- `package.json`: define las dependencias y los comandos necesarios para ejecutar y desarrollar la aplicación.
 
-Lovable sincronizó los metadatos de 20 imágenes, pero no los archivos PNG originales. Por eso, para que el proyecto sea completamente independiente de los recursos alojados por Lovable, todavía hay que incorporar los archivos originales de las láminas en `src/assets/` y actualizar sus importaciones en `src/lib/projects.ts`.
-
-No se modificó el diseño ni la lógica original del proyecto durante la incorporación al portfolio.
+La implementación combina componentes de interfaz, organización de contenido y recursos visuales para ofrecer una presentación digital clara e interactiva de los proyectos académicos.
