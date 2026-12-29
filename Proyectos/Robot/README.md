@@ -2,7 +2,7 @@
 
 **Año:** 2026  
 **Materia:** Programación III  
-**Algoritmo:** Greedy (búsqueda voraz)  
+**Algoritmo:** GREEDY (búsqueda voraz)  
 **Entorno:** Simulador Unitree G1 / MuJoCo  
 **Lenguaje:** Python
 
@@ -20,18 +20,10 @@ La solución contempla la validación de celdas transitables, obstáculos, zonas
 
 Los escenarios muestran que GREEDY es simple y rápido, pero no garantiza encontrar la ruta óptima ni una solución cuando existe un camino alternativo, porque no retrocede sobre decisiones anteriores.
 
-## Contenido del proyecto
+## Archivos del proyecto
 
-- Código Python del planificador y la integración con el simulador.
-- Mapas de prueba en formato JSON.
-- Registros de las ejecuciones.
-- Resultados generados por cada escenario.
-- Archivos del entorno de simulación y recursos del robot Unitree G1.
-
-## Archivos
-
-- **[Código completo del proyecto (ZIP)](Planificador_Rutas_Unitree_G1.zip)
-- **[Informe del proyecto (PDF)](Informe_Planificador_Rutas_Unitree_G1.pdf)
+- [Descargar código completo del proyecto (ZIP)](Planificador_Rutas_Unitree_G1.zip)
+- [Consultar informe del proyecto (PDF)](Informe_Planificador_Rutas_Unitree_G1.pdf)
 
 ## Tecnologías y conocimientos aplicados
 
@@ -39,4 +31,4 @@ Python, algoritmos GREEDY, heurística de distancia Manhattan, estructuras de da
 
 ## Ejecución
 
-El ZIP incluye los archivos de instrucciones y los lanzadores para Windows. Para reproducir la demostración se requiere configurar el entorno de simulación y sus dependencias, según las instrucciones incluidas en el proyecto.
+El ZIP incluye el código, los mapas de prueba, los archivos de configuración y las instrucciones para ejecutar el proyecto. Para reproducir la demostración se requiere configurar el entorno de simulación y sus dependencias, según las instrucciones incluidas en el paquete.
