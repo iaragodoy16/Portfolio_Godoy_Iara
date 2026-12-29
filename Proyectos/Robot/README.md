@@ -2,7 +2,6 @@
 
 **Año:** 2026  
 **Materia:** Programación III  
-**Integrantes:** Iara Godoy, Andrés Lescano y Mateo Latigano  
 **Algoritmo:** Greedy (búsqueda voraz)  
 **Entorno:** Simulador Unitree G1 / MuJoCo  
 **Lenguaje:** Python
@@ -31,8 +30,8 @@ Los escenarios muestran que GREEDY es simple y rápido, pero no garantiza encont
 
 ## Archivos
 
-- **[Código completo del proyecto (ZIP)](Planificador_Rutas_Unitree_G1.zip)** — subir aquí el ZIP preparado.
-- **[Informe del proyecto (PDF)](Informe_Planificador_Rutas_Unitree_G1.pdf)** — subir aquí el informe renombrado.
+- **[Código completo del proyecto (ZIP)](Planificador_Rutas_Unitree_G1.zip)
+- **[Informe del proyecto (PDF)](Informe_Planificador_Rutas_Unitree_G1.pdf)
 
 ## Tecnologías y conocimientos aplicados
 
