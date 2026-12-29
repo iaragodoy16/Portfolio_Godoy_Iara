@@ -1,14 +1,15 @@
-# Página web del portfolio
+# Portfolio de estudiante de Arquitectura
 
-**Tipo de proyecto:** Sitio web personal  
+**Año:** 2026  
+**Institución:** Universidad de Buenos Aires (UBA)  
 **Herramienta de desarrollo:** Lovable
 
 ## Descripción
 
-Este proyecto contiene la página web personal del portfolio. El sitio fue diseñado y desarrollado en Lovable.
+Página web que reúne y presenta trabajos académicos realizados por un estudiante de Arquitectura de la Universidad de Buenos Aires (UBA). El sitio organiza distintos proyectos y trabajos desarrollados durante su formación.
 
-## Contenido
+## Código fuente
 
-En esta carpeta se incorporarán el código fuente y los recursos del sitio exportados o sincronizados desde Lovable.
+En esta carpeta se incorporará el código fuente y los recursos exportados o sincronizados desde Lovable.
 
-**Estado:** pendiente de integrar los archivos del proyecto de Lovable.
+**Estado:** pendiente de integrar los archivos del proyecto.
