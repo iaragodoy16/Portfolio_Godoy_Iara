@@ -1,14 +1,13 @@
 # Sitio web para estudiante de Arquitectura
 
 **Año:** 2026  
-**Desarrollo:** realizado por mí  
 **Destinatario:** Estudiante de Arquitectura de la Universidad de Buenos Aires (UBA)  
 **Herramienta de desarrollo:** Lovable  
 **Tecnologías del proyecto:** React, TypeScript, Vite y Tailwind CSS
 
 ## Descripción
 
-Diseño y desarrollo de una página web realizada por mí para un estudiante de Arquitectura de la UBA. El sitio presenta sus trabajos académicos mediante una experiencia visual interactiva: un libro digital en el que cada hoja muestra un proyecto y sus láminas.
+Diseño y desarrollo de una página web para un estudiante de Arquitectura de la UBA. El sitio presenta sus trabajos académicos mediante una experiencia visual interactiva: un libro digital en el que cada hoja muestra un proyecto y sus láminas.
 
 ## Sitio web
 
