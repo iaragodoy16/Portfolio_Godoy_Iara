@@ -19,12 +19,12 @@ A lo largo de mi formación trabajé con diferentes lenguajes, tecnologías y he
 
 ## Mis proyectos
 
-### 1. Portfolio de estudiante de Arquitectura
-**Año:** 2026 · **Institución:** Universidad de Buenos Aires (UBA) · **Herramienta:** Lovable
+### 1. Sitio web para estudiante de Arquitectura
+**Año:** 2026 · **Cliente / destinatario:** Estudiante de Arquitectura de la Universidad de Buenos Aires (UBA) · **Herramienta:** Lovable
 
-Página web que reúne y presenta trabajos académicos realizados por un estudiante de Arquitectura de la UBA. El portfolio organiza los proyectos y trabajos desarrollados durante su formación.
+Diseño y desarrollo de una página web realizada por mí para un estudiante de Arquitectura de la UBA. El sitio está pensado para organizar y presentar sus trabajos académicos y proyectos realizados durante su formación.
 
-[Ver presentación del proyecto](Proyectos/Pagina-Web/README.md)
+[Ver sitio web](https://lovable.dev/preview/k9IpH0xxZuWQpib7v67g5CEeCYQWKoRL) · [Ver presentación del proyecto](Proyectos/Pagina-Web/README.md)
 
 ### 2. Sistema de Gestión y Trazabilidad Logística – Andreani
 **Año:** 2026 · **Materia:** Ingeniería de Datos · **Tecnología principal:** SQL Server / T-SQL
