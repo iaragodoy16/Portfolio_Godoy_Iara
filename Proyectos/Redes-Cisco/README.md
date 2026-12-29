@@ -6,14 +6,10 @@ Colección de actividades prácticas realizadas durante la cursada de Redes de D
 
 ## Actividades
 
-- **Configuración de VLANs:** segmentación lógica de la red.
-- **Actividad 2:** práctica de configuración y conexión de dispositivos.
-- **Corrección de la Actividad 2:** versión corregida del trabajo.
-- **Actividad 3 – Conexiones seriales y rutas estáticas:** interconexión de routers mediante enlaces seriales y configuración de rutas estáticas.
-- **Actividad 3 – Conexión Ethernet:** topología con conexiones Ethernet.
+1. [Configuración de VLANs](Configuracion_VLANs_Cisco_Packet_Tracer.pkt)
+2. [Actividad 2 – Redes](Actividad_2_Redes_Cisco_Packet_Tracer.pkt)
+3. [Corrección de la Actividad 2](Actividad_2_Correccion_Cisco_Packet_Tracer.pkt)
+4. [Actividad 3 – Conexiones seriales y rutas estáticas](Actividad_3_Conexiones_Seriales_y_Rutas_Estaticas.pkt)
+5. [Actividad 3 – Conexión Ethernet](Actividad_3_Conexion_Ethernet.pkt)
 
-## Archivos de Packet Tracer
-
-Los archivos `.pkt` permiten abrir y explorar las topologías y configuraciones en Cisco Packet Tracer.
-
-> Los archivos de las actividades todavía deben incorporarse a esta carpeta para que puedan descargarse desde el portfolio.
+Los archivos `.pkt` se pueden descargar y abrir con Cisco Packet Tracer.
